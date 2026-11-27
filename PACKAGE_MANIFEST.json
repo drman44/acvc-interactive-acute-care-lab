@@ -1,0 +1,14 @@
+{
+  "name": "ACVC Interactive Acute Cardiovascular Care Lab",
+  "package_version": "0.3.0-executive-demo",
+  "date": "2026-11-27",
+  "entrypoint": "site/index.html",
+  "github_pages_workflow": ".github/workflows/pages.yml",
+  "windows_one_action": "PUBLISH_TO_GITHUB.bat",
+  "powershell": "PUBLISH_TO_GITHUB.ps1",
+  "mac_linux": "publish_to_github.sh",
+  "clinical_status": "evidence checked; faculty validation pending",
+  "official_endorsement": false,
+  "contains_real_patient_data": false,
+  "uses_live_ai_api": false
+}

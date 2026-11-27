@@ -1,0 +1,45 @@
+{
+  "preflight": {
+    "returncode": 0,
+    "stdout": "ACVC GitHub preflight\n====================\n\\nPASS: repository structure and static safety markers look valid.",
+    "stderr_tail": "  File \"/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py\", line 764, in __call__\n  File \"/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py\", line 175, in call\nartifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection."
+  },
+  "node_check_core.js": {
+    "returncode": 0,
+    "stderr": ""
+  },
+  "node_check_content.js": {
+    "returncode": 0,
+    "stderr": ""
+  },
+  "node_check_app.js": {
+    "returncode": 0,
+    "stderr": ""
+  },
+  "test_core.js": {
+    "returncode": 0,
+    "stdout": "All ACVC core tests passed.",
+    "stderr": ""
+  },
+  "test_stage3_static.js": {
+    "returncode": 0,
+    "stdout": "All Stage 3 static hardening tests passed.",
+    "stderr": ""
+  },
+  "html": {
+    "h1_count": 1,
+    "duplicate_ids": [],
+    "missing_internal_anchors": [],
+    "robots_noindex": true,
+    "unofficial_notice": true
+  },
+  "workflow": {
+    "checkout_v6": true,
+    "configure_pages_v5": true,
+    "upload_pages_artifact_v4": true,
+    "deploy_pages_v4": true,
+    "workflow_dispatch": true,
+    "permissions": true,
+    "publish_only_site": true
+  }
+}
