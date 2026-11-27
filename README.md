@@ -2,6 +2,8 @@
 
 > **Unofficial concept prototype · Evidence checked · Faculty validation pending**
 
+**Version:** Concept v0.3 · Executive Demo
+
 A browser-based, case-driven educational demonstrator for acute cardiovascular care.  
 The current executive demo contains one complete synthetic **Cardiogenic Shock** module.
 

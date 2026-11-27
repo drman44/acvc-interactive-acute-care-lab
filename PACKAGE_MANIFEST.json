@@ -1,5 +1,6 @@
 {
   "name": "ACVC Interactive Acute Cardiovascular Care Lab",
+  "version_label": "Concept v0.3 · Executive Demo",
   "package_version": "0.3.0-executive-demo",
   "date": "2026-11-27",
   "entrypoint": "site/index.html",

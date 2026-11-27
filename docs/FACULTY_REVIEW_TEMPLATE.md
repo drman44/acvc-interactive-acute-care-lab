@@ -1,7 +1,7 @@
 # Faculty Review Template
 
 **Module:** Cardiogenic Shock  
-**Version:** v0.3 Executive Demo  
+**Version:** Concept v0.3 · Executive Demo  
 **Evidence lock:** 27 November 2026  
 **Reviewer:** ____________________  
 **Date:** ____________________

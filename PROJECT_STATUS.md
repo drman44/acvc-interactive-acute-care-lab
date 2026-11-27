@@ -1,6 +1,6 @@
 # Project Status
 
-**Version:** v0.3 Executive Demo  
+**Version:** Concept v0.3 · Executive Demo  
 **Date:** 27 November 2026  
 **Status:** Working demonstrator; evidence checked; faculty validation pending.
 

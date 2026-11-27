@@ -5,7 +5,7 @@ const ACVC_CONTENT = {
     duration: "20–25 min",
     evidenceDate: "27 Nov 2026",
     status: "Evidence checked · Faculty validation pending",
-    version: "v0.3 Executive Demo",
+    version: "Concept v0.3 · Executive Demo",
     owner: "Project concept team",
     reviewRequired: true,
     synthetic: true
